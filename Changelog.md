@@ -43,3 +43,9 @@
     * If the window visibility is <20% in the screen(s), the window will appear in the default location.
     * If the window size in less than the minimum size, the window size will be the default one.
     * The input popup didn't showed up.
+* [v0.3.9](https://github.com/alvr/ASFui/compare/0.3.8...0.3.9) (27/10/2016):
+    * Check if the remote URL is valid and running.
+    * Show tooltip on buttons.
+    * Custom dropdown menu for redeem.
+    * Removed StatusStrip.
+    * Compatible with ASF v2.1.5.5+
