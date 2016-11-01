@@ -49,7 +49,7 @@
     * Custom dropdown menu for redeem.
     * Removed StatusStrip.
     * Compatible with ASF v2.1.5.5+
-* [v0.4](https://github.com/alvr/ASFui/compare/0.3.9...0.4.0) (01/11/2016):
+* [v0.4](https://github.com/alvr/ASFui/compare/0.3.9...0.4) (01/11/2016):
     * Removed duplicated output.
     * Stop ASFui when no bot is running.
     * Reload bot list when a change in a bot config is done.
