@@ -57,3 +57,6 @@
     * Removed "Redeem" dropdown menu, replaced with individual buttons.
     * Added option to autostart.
     * Added option to disable minimize-to-tray.
+* [v0.5](https://github.com/alvr/ASFui/compare/0.4.1...0.5) (17/12/2016):
+    * Added `pause^`.
+    * Compatible with ASF v2.1.7.6+.
